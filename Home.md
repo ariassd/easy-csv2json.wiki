@@ -67,7 +67,7 @@ _Result json_
 
 ### More output samples here
 
-[📤 Go to samples](./docs/samples.md)
+[📤 Go to samples](https://github.com/ariassd/easy-csv2json/wiki/Samples)
 
 ### Parameter options
 
@@ -101,7 +101,7 @@ const eCsv = new EasyCSV2JSON();
 await eCsv.init(options):
 ```
 
-[See methods here](docs/methods.md)
+[See methods here](https://github.com/ariassd/easy-csv2json/wiki/Methods)
 
 ## Status
 
