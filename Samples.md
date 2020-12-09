@@ -1,4 +1,4 @@
-[🔙 Back to home](../home.md)
+[🔙 Back to home](https://github.com/ariassd/easy-csv2json/wiki)
 
 # Samples
 
