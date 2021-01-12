@@ -72,7 +72,7 @@ _Result json_
 
 ### More output samples here
 
-### [📤 See more to samples here](https://github.com/ariassd/easy-csv2json/wiki/docs/samples)
+### [📤 See more to samples here](./samples)
 
 ### Parameter options
 
@@ -99,7 +99,7 @@ _Result json_
 
 ## Methods
 
-### [See methods documentation here](https://github.com/ariassd/easy-csv2json/wiki/docs/methods)
+### [See methods documentation here](./methods)
 
 EasyCSV2JSON used as a instanced class provide the following methods.
 

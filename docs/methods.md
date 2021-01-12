@@ -1,4 +1,4 @@
-[🔙 Back to readme](https://github.com/ariassd/easy-csv2json/wiki)
+[🔙 Back to readme](./)
 
 ## Methods
 
