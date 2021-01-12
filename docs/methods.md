@@ -1,4 +1,4 @@
-[🔙 Back to readme](../readme.md)
+[🔙 Back to readme](https://github.com/ariassd/easy-csv2json/wiki)
 
 ## Methods
 
@@ -29,7 +29,7 @@ VOID
 const ecsv = new EasyCSV2JSON();
 await ecsv.init({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: false,
   metadata: false,
 } as EasyCSV2JSONInput);
@@ -59,7 +59,7 @@ Array containing arrays of `Cell` ( a table of cells )
 const ecsv = new EasyCSV2JSON();
 await ecsv.init({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: false,
   metadata: false,
 } as EasyCSV2JSONInput);
@@ -98,7 +98,7 @@ Possible results
 const ecsv = new EasyCSV2JSON();
 await ecsv.init({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: false,
   metadata: false,
 } as EasyCSV2JSONInput);
@@ -131,12 +131,12 @@ Column row to find the specific cell. Eg: `A1`
 const ecsv = new EasyCSV2JSON();
 await ecsv.init({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: false,
   metadata: true,
 } as EasyCSV2JSONInput);
 
-await ecsv.val('a1');
+await ecsv.val("a1");
 ```
 
 _Result_
@@ -174,12 +174,12 @@ VOID
 const ecsv = new EasyCSV2JSON();
 await ecsv.init({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: false,
   metadata: false,
 } as EasyCSV2JSONInput);
 
-await ecsv.setVal('b4', 'hello');
+await ecsv.setVal("b4", "hello");
 ```
 
 _Result_
@@ -223,12 +223,12 @@ Column row to find the specific cell. Eg: `A1`
 const ecsv = new EasyCSV2JSON();
 await ecsv.init({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: false,
   metadata: true,
 } as EasyCSV2JSONInput);
 
-await ecsv.cell('a1');
+await ecsv.cell("a1");
 ```
 
 _Result_
@@ -276,14 +276,14 @@ Function that receives as a parameters `value` the value of the cell and `$this`
 const ecsv = new EasyCSV2JSON();
 await ecsv.init({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: false,
   metadata: false,
 } as EasyCSV2JSONInput);
 
-await ecsv.applyFormula('B3', async (value: any, csvObject: EasyCSV2JSON) => {
-  console.log('lets apply some changes to ', value);
-  return '🧄 ' + value; // 👈 new value for the cell
+await ecsv.applyFormula("B3", async (value: any, csvObject: EasyCSV2JSON) => {
+  console.log("lets apply some changes to ", value);
+  return "🧄 " + value; // 👈 new value for the cell
 });
 ```
 
@@ -336,12 +336,12 @@ Exact value to find on each cell Eg:`YAM 1000g`
 const ecsv = new EasyCSV2JSON();
 await ecsv.init({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: false,
   metadata: false,
 } as EasyCSV2JSONInput);
 
-await ecsv.filterVal('B', 'YAM 1000g');
+await ecsv.filterVal("B", "YAM 1000g");
 ```
 
 _Result_
@@ -387,14 +387,12 @@ The second parameter is a function that receives as a parameters the value of th
 const ecsv = new EasyCSV2JSON();
 await ecsv.init({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: false,
   metadata: false,
 } as EasyCSV2JSONInput);
 
-const filteredData: EasyCSV2JSON = await eCsv.filterFn('B', (value) =>
-  new RegExp(/onion/i).test(value),
-);
+const filteredData: EasyCSV2JSON = await eCsv.filterFn("B", (value) => new RegExp(/onion/i).test(value));
 ```
 
 _Result_
@@ -438,7 +436,7 @@ Possible results
 const ecsv = new EasyCSV2JSON();
 await ecsv.init({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: false,
   metadata: false,
 } as EasyCSV2JSONInput);
@@ -483,18 +481,18 @@ Value you need to infer type
 #### 👁‍🗨 Example
 
 ```typescript
-console.log(await EasyCSV2JSON.inferType('true'));
+console.log(await EasyCSV2JSON.inferType("true"));
 // 👉 { value: true, type: 'boolean', column: '', row: 0 }
 
-console.log(await EasyCSV2JSON.inferType('Tom'));
+console.log(await EasyCSV2JSON.inferType("Tom"));
 // 👉 { value: 'Tom', type: 'string', column: '', row: 0 }
 
-console.log(await EasyCSV2JSON.inferType('1'));
+console.log(await EasyCSV2JSON.inferType("1"));
 // 👉 { value: 1, type: 'number', column: '', row: 0 }
 
-console.log(await EasyCSV2JSON.inferType('false'));
+console.log(await EasyCSV2JSON.inferType("false"));
 // 👉 { value: false, type: 'boolean', column: '', row: 0 }
 
-console.log(await EasyCSV2JSON.inferType('2020-12-25'));
+console.log(await EasyCSV2JSON.inferType("2020-12-25"));
 // 👉 { value: 2020-12-25T00:00:00.000Z, type: 'date', column: '', row: 0 }
 ```

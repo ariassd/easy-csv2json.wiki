@@ -1,4 +1,4 @@
-[🔙 Back to readme](../readme.md)
+[🔙 Back to readme](https://github.com/ariassd/easy-csv2json/wiki)
 
 # Samples
 
@@ -9,7 +9,7 @@ _Parameters_
 ```typescript
 EasyCSV2JSON.convert({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: false,
   metadata: false,
 } as EasyCSV2JSONInput);
@@ -38,7 +38,7 @@ _Parameters_
 ```typescript
 EasyCSV2JSON.convert({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: true,
   metadata: false,
 } as EasyCSV2JSONInput);
@@ -66,7 +66,7 @@ _Parameters_
 ```typescript
 EasyCSV2JSON.convert({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: false,
   metadata: true,
 } as EasyCSV2JSONInput);
@@ -145,7 +145,7 @@ _Parameters_
 ```typescript
 EasyCSV2JSON.convert({
   file: ab,
-  charSep: ',',
+  charSep: ",",
   headers: true,
   metadata: true,
 } as EasyCSV2JSONInput);
