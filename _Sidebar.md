@@ -1,5 +1,5 @@
 # Easy CSV2JSON
 
-- [🛖 Home](https://github.com/ariassd/easy-csv2json/wiki/)
+- [🛖 Home](../)
 - [📤 Samples](./samples)
-- [📚 Methods](/docs/methods)
+- [📚 Methods](./methods)
