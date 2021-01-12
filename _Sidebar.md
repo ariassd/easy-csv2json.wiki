@@ -1,5 +1,5 @@
 # Easy CSV2JSON
 
-- [🛖 Home](../)
+- [🛖 Home](./)
 - [📤 Samples](./samples)
 - [📚 Methods](./methods)
