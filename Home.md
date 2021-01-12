@@ -67,7 +67,7 @@ _Result json_
 
 ### More output samples here
 
-[📤 Go to samples](https://github.com/ariassd/easy-csv2json/wiki/Samples)
+[📤 Go to samples](./Samples)
 
 ### Parameter options
 
